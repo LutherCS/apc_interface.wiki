@@ -20,7 +20,11 @@ This reroutes the application to the homepage instead of the login template, all
 10.26.2017: This issue was caused because the department abbreviations for Music and Museum Studies are stored as MUS and MUST, respectively. The AngularJS filter used to obtain the correct department only required that the key prefix MUS match, and so returned MUST as well.
 
 From the issue tracker: In `proposal.js`, the default department is set with the line
+
 `$scope.selectedDept = $filter("filter")($scope.depts, { abbrev : $scope.proposal.newCourse.dept})[0];`
+
 which by default searches any string that matches "MUS" at the start. We can force the comparator to be more strict and only retrieve the items which match the department abbreviation exactly by changing this to
+
 `$scope.selectedDept = $filter("filter")($scope.depts, { abbrev : $scope.proposal.newCourse.dept}, true)[0];`
+
 After applying this fix, the error appears to have been fixed.
