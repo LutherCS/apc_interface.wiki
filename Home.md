@@ -4,7 +4,7 @@ _Welcome to the APC Interface wiki!_
 
 Originally developed by Jonathan Opdahl, Aidan Schmitt, and Kyle McNeese, the APC Interface is a tool with which Luther faculty may introduce new courses and modifications to courses, as well as browse the list of classes past, present, and proposed. The APC Interface is under active development, and this wiki will serve as the center for future documentation regarding the project.
 
-Useful Links
-[[Setup|Setup]]. Instructions for setting up the database and source code for use in your local development environment.
-[[Update Log|Update Log]]. Detailed explanations of the bugs we fixed or the enhancements we made and how we fixed them.
-[[Unit Tests|Unit Tests]]. Detailed descriptions of our unit tests, implemented with Karma and Jasmine for AngularJS.
+### Useful Links
+[[Setup|Setup]]. Instructions for setting up the database and source code for use in your local development environment.  
+[[Update Log|Update Log]]. Detailed explanations of the bugs we fixed or the enhancements we made and how we fixed them.  
+[[Unit Testing|Unit Testing]]. Detailed descriptions of our unit tests, implemented with Karma and Jasmine for AngularJS.
