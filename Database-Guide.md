@@ -497,6 +497,35 @@ This collection is currently not supported. Coming Spring semester.
 
 </table>
 
+### General Education Requirements
+
+A list of general education requirements that can be updated with an upcoming admin tool.
+
+<table>
+  <tbody>
+    <tr>
+      <td class="field">name</td>
+      <td class="type">str</td>
+      <td class="desc">The abbrevation for the gen ed. For example, INTCL, HIST, or QUANT.</td>
+    </tr>
+    <tr>
+      <td class="field">title</td>
+      <td class="type">str</td>
+      <td class="desc">The full-length title of the gen ed. For example, Intercultural, History, or Quantitative.</td>
+    </tr>
+    <tr>
+      <td class="field">effective</td>
+      <td class="type">str</td>
+      <td class="desc">The date the gen ed requirement came or will come into effect saved as a string in the format output by Date().toJSON(). For any gen ed requirement that existed before the system came into effect, the date field is set to <code>(new Date(1483, 11, 10)).toJSON() = "1483-12-10T06:00:00.000Z"</code>, Martin Luther's date of birth.</td>
+    </tr>
+    <tr>
+      <td class="field">end</td>
+      <td class="type">str</td>
+      <td class="desc">The date the gen ed requirement ended or will end saved as a string in the format output by Date().toJSON(). A null value indicates no end date for the gen ed was set.</td>
+    </tr>
+  </tbody>
+</table>
+
 **If you update the database, please make sure this document is updated as well.
 
 [Top](#top)
