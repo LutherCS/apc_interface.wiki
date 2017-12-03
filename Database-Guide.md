@@ -526,6 +526,35 @@ A list of general education requirements that can be updated with an upcoming ad
   </tbody>
 </table>
 
+### Calendar Events
+
+The list of events observed by the APC.
+
+<table>
+  <tbody>
+    <tr>
+      <td class="field">title</td>
+      <td class="type">str</td>
+      <td class="desc">A brief but descriptive title for the event.</td>
+    </tr>
+    <tr>
+      <td class="field">date</td>
+      <td class="type">str</td>
+      <td class="desc">The date and time the event takes place in Date.prototype.toJSON() format.</td>
+    </tr>
+    <tr>
+      <td class="field">tags</td>
+      <td class="type">str array</td>
+      <td class="desc">An array of strings with indefinite purpose. Used primarily for extensibility.</td>
+    </tr>
+    <tr>
+      <td class="field">description</td>
+      <td class="type">str</td>
+      <td class="desc">A detailed description of the event.</td>
+    </tr>
+  </tbody>
+</table>
+
 **If you update the database, please make sure this document is updated as well.
 
 [Top](#top)
