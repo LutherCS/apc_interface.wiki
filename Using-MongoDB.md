@@ -54,7 +54,7 @@ will return a list of all proposals owned by user `luthma01@luther.edu`.
 
 ### Modifying a Proposal from the Shell
 
-It may be important to make changes to proposals that are already in the database. For instance, the course with ID 10111483 may be offered in the fall, but the proposal statues that it will be offered in the spring. To make the change, we use the `$set` operator in conjunction with the `update` function as follows:
+It may be important to make changes to proposals that are already in the database. For instance, the course with ID 10111483 may be offered in the fall, but the proposal states that it will be offered in the spring. To make the change, we use the `$set` operator in conjunction with the `update` function as follows:
 ```
 db.proposals.update({ "_id" : 10111483 }, { $set : { "terms" : ["FALL"] } })
 ```
