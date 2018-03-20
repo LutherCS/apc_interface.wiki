@@ -323,6 +323,16 @@ This document details the design of the database, giving the fields in the colle
 
 </tr>
 
+<tr>
+
+<td class="field">action</td>
+
+<td class="type">str</td>
+
+<td class="desc">The action to be taken upon the passing of the proposal. Currently only takes on the value "DEL" when a course is marked for deletion.</td>
+
+</tr>
+
 <tr class="odd">
 
 <td class="field">oldCourse</td>
