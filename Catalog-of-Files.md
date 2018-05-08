@@ -40,5 +40,7 @@ This page serves as a directory for the various files in the Luther Course Propo
 * `user-profile.html` - Defines the user profile page.
 
 ## Miscellaneous
-
+* `bin/add_geneds_db.sh` - Add existing general education requirements to the database.
+* `bin/populate_db.sh` - Flush and add existing courses and general education requirements to database.
+* `bin/populate_mock_db.sh` - Add some mock proposals to the database.
 * `favicon.ico` - A dummy favicon added to the project. Unused, but necessary for the project to run correctly on Firefox due to a bug in the implementation of favicons.
