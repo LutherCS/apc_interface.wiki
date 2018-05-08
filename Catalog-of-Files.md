@@ -21,8 +21,24 @@ This page serves as a directory for the various files in the Luther Course Propo
 * `proposal.js` - Handles the creation and editing of proposals, including any and all relevant form validation. Uses database-driven general education requirements.
 * `user.js` - Handles the user's preferences page. Allows users to specify their department and allows administrators to edit user permissions.
 
-### Templates
-* `` - 
+### Libraries
+* `angular`/`angular-route` - Standard angular libraries. Used to define structure and behavior of front end.
+* `bootstrap` - Used to dynamically style the front end for desktop/laptop and mobile.
+* `jquery` - Standard jquery library.
+* `pdfmake` - Used to generated PDFs on the client's side, allowing for printer-friendly printing.
 
-### Miscellaneous
+### Templates
+* `btn-menu.html` - Defines hamburger menu containing Approved and Reject options found throughout project.
+* `confirmation-popup.html` - Defines modal appearing when trying to reject/delete a proposal.
+* `course-deletion-popup.html` - Defines modal appearing when tring to delete a course.
+* `course-forum.html` - Defines comment panel appearing in proposal information page.
+* `course-info.html` - Defines the course/proposal information page accessible by clicking on course/proposal name.
+* `course.html` - Defines the course cards as they appear on the dashboard.
+* `edit-proposal.html` - Defines proposal edit page. Does NOT handle course deletion proposals.
+* `navbar.html` - Defines navbar visible on every page.
+* `preferences-modal.html` - Defines the modal for editing preferences.
+* `user-profile.html` - Defines the user profile page.
+
+## Miscellaneous
+
 * `favicon.ico` - A dummy favicon added to the project. Unused, but necessary for the project to run correctly on Firefox due to a bug in the implementation of favicons.
