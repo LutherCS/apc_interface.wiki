@@ -9,10 +9,20 @@ This page serves as a directory for the various files in the Luther Course Propo
 
 ## Frontend
 ### Controllers
-
+* `app.js` - Main controller for front end. Defines events for proposal editing, such as PROPOSAL_ADDED and PROPOSAL_REMOVED, and initializes the project. Defines window panes on dashboard and _retreves all information in database at startup_. Defines `mainCtrl`.
+* `app.config.js` - Defines routing for project and associates controllers with routes. Look here to determine which controllers match to which templates.
+* `archives.js` - Handles archival of proposals. Inactive until proposal database is imported from registrar's SQL dump to the Mongo database.
+* `course.js` - Handles all functionality related to courses. Used for displaying course cards on dashboard and for displaying course information on course information page. Also handles the display of proposal-related information on dashboard and course information page. Responsible for the generation printer-friendly pages as well as the deletion of proposals and courses.
+* `dashboardModule.js` - Responsible for defining the behavior of the various panels on the dashboard. Responsible for implementing the sorting and filtering functionality found in each pane.
+* `dataServ.js` - Handles the submitting of requests to the backend via the API defined in the Java source. Returns any relevant response or raises errors.
+* `forum.js` - Defines the behavior of the comment panels found on proposal information pages.
+* `login.js` - Handles the authentication of users at the login page.
+* `nav.js` - Defines the behavior of the nav bar located at the top of the website at all times. This includes the definition of the Angular.js directive used to represent the nav bar as well as the filtering function used to narrow the user's search.
+* `proposal.js` - Handles the creation and editing of proposals, including any and all relevant form validation. Uses database-driven general education requirements.
+* `user.js` - Handles the user's preferences page. Allows users to specify their department and allows administrators to edit user permissions.
 
 ### Templates
-
+* `` - 
 
 ### Miscellaneous
 * `favicon.ico` - A dummy favicon added to the project. Unused, but necessary for the project to run correctly on Firefox due to a bug in the implementation of favicons.
